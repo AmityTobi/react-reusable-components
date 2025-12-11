@@ -1,0 +1,61 @@
+body {
+  background: #1c1c1c;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 2rem;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+/* FormField */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin: 1rem 0;
+  gap: 0.3rem;
+}
+
+input,
+textarea {
+  padding: 0.6rem;
+  border-radius: 6px;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  color: white;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+/* Tabs */
+.tab-buttons {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.tab {
+  padding: 0.4rem 0.8rem;
+  background: #333;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.tab:hover {
+  background: #444;
+}
+
+.tab.active {
+  background: #5c85ff;
+}
+
+.tab-content {
+  padding: 1rem;
+  background: #2a2a2a;
+  border-radius: 6px;
+}
